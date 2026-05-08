@@ -1,0 +1,11 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877A -DL -O11111114 -fo8 -N"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab-8-Speed Control PWM DC Motor\sppedcontrol.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab-8-Speed Control PWM DC Motor\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" "sppedcontrol.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl" "__Lib_PWM_c21.mcl"	 
+hint: 0	1139	Available RAM: 352 [bytes], Available ROM: 8192 [bytes]	 
+diagnostics: 0	122	Compilation Started	sppedcontrol.c
+diagnostics: 41	123	Compiled Successfully	sppedcontrol.c
+diagnostics: 0	127	All files Compiled in 110 ms	 
+hint: 0	1144	Used RAM (bytes): 7 (2%)  Free RAM (bytes): 345 (98%)	Used RAM (bytes): 7 (2%)  Free RAM (bytes): 345 (98%)
+hint: 0	1144	Used ROM (program words): 213 (3%)  Free ROM (program words): 7979 (97%)	Used ROM (program words): 213 (3%)  Free ROM (program words): 7979 (97%)
+diagnostics: 0	125	Project Linked Successfully	sppedcontrol.mcppi
+diagnostics: 0	128	Linked in 15 ms	 
+diagnostics: 0	129	Project 'sppedcontrol.mcppi' completed: 281 ms	 
+diagnostics: 0	103	Finished successfully: 21 Jul 2025, 10:41:43	sppedcontrol.mcppi

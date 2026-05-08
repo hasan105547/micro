@@ -1,0 +1,11 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877A -DL -O11111114 -fo8 -N"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab-9-Dot Matrix\MyProject.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab-9-Dot Matrix\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" "Dot_Matrix.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl"	 
+hint: 0	1139	Available RAM: 352 [bytes], Available ROM: 8192 [bytes]	 
+diagnostics: 0	122	Compilation Started	Dot_Matrix.c
+diagnostics: 45	123	Compiled Successfully	Dot_Matrix.c
+diagnostics: 0	127	All files Compiled in 78 ms	 
+hint: 0	1144	Used RAM (bytes): 55 (16%)  Free RAM (bytes): 297 (84%)	Used RAM (bytes): 55 (16%)  Free RAM (bytes): 297 (84%)
+hint: 0	1144	Used ROM (program words): 180 (2%)  Free ROM (program words): 8012 (98%)	Used ROM (program words): 180 (2%)  Free ROM (program words): 8012 (98%)
+diagnostics: 0	125	Project Linked Successfully	MyProject.mcppi
+diagnostics: 0	128	Linked in 16 ms	 
+diagnostics: 0	129	Project 'MyProject.mcppi' completed: 250 ms	 
+diagnostics: 0	103	Finished successfully: 21 Jul 2025, 11:13:34	MyProject.mcppi

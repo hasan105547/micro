@@ -1,0 +1,12 @@
+0	1	mikroCPIC1618.exe -MSF -DBG -pP16F877A -DL -O11111114 -fo8 -N"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab_3_1-Dual_digit_CC_with_button\Dual_digitbutton_ca.mcppi" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Defs\" -SP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" -SP"E:\ICE 3-1\Microcontroller and Computer Architecture\Lab\Lab_3_1-Dual_digit_CC_with_button\" -IP"C:\Users\Public\Documents\Mikroelektronika\mikroC PRO for PIC\Uses\P16\" "Dual_digitbutton_ca.c" "__Lib_Math.mcl" "__Lib_MathDouble.mcl" "__Lib_System.mcl" "__Lib_Delays.mcl"	 
+hint: 0	1139	Available RAM: 352 [bytes], Available ROM: 8192 [bytes]	 
+diagnostics: 0	122	Compilation Started	Dual_digitbutton_ca.c
+diagnostics: 58	123	Compiled Successfully	Dual_digitbutton_ca.c
+hint: 4	1164	Variable 'd1' has been eliminated by optimizer	Dual_digitbutton_ca.c
+diagnostics: 0	127	All files Compiled in 157 ms	 
+hint: 0	1144	Used RAM (bytes): 24 (7%)  Free RAM (bytes): 328 (93%)	Used RAM (bytes): 24 (7%)  Free RAM (bytes): 328 (93%)
+hint: 0	1144	Used ROM (program words): 359 (4%)  Free ROM (program words): 7833 (96%)	Used ROM (program words): 359 (4%)  Free ROM (program words): 7833 (96%)
+diagnostics: 0	125	Project Linked Successfully	Dual_digitbutton_ca.mcppi
+diagnostics: 0	128	Linked in 31 ms	 
+diagnostics: 0	129	Project 'Dual_digitbutton_ca.mcppi' completed: 360 ms	 
+diagnostics: 0	103	Finished successfully: 21 Sep 2025, 17:08:56	Dual_digitbutton_ca.mcppi

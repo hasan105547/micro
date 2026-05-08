@@ -1,0 +1,18 @@
+
+void main()
+{
+    TRISC = 0b00000000;  // All PORTC pins as output
+    TRISD = 0b00000000;  // All PORTD pins as output
+
+    while(1)
+    {
+        PORTD = 0b10000000; PORTC = 0b00000000; delay_ms(200);
+        PORTD = 0b01000000; PORTC = 0b11111111; delay_ms(200);
+        PORTD = 0b00100000; PORTC = 0b11111111; delay_ms(200);
+        PORTD = 0b00010000; PORTC = 0b00011000; delay_ms(200);
+        PORTD = 0b00001000; PORTC = 0b00011000; delay_ms(200);
+        PORTD = 0b00000100; PORTC = 0b11111111; delay_ms(200);
+        PORTD = 0b00000010; PORTC = 0b11111111; delay_ms(200);
+        PORTD = 0b00000001; PORTC = 0b00000000; delay_ms(200);
+    }
+}
